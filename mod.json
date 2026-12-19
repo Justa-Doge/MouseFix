@@ -1,15 +1,12 @@
 {
 	"geode": "6.1.0",
 	"gd": {
-		"win": "2.2091",
-		"android": "2.2091",
-		"mac": "2.2091",
-		"ios": "2.2091"
+		"win": "2.2091"
 	},
 	"id": "justadoge.mousefix",
 	"name": "MouseFix",
 	"version": "1.0.0",
-	"developer": "justa",
+	"developer": "Justa_Doge",
 	"description": "",
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
